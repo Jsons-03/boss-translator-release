@@ -1,9 +1,9 @@
 {
-  "version": "1.11.2",
+  "version": "1.12.0",
   "minVersion": "1.7.0",
   "date": "2026-12-14",
-  "notes": "1. 安装包改为压缩混淆后的代码，解压不再能直接读源码（体积从 158 KB 降到 81 KB）\n2. 新增构建脚本，每次发版自动压缩混淆 + 自检 + 出 sha256\n3. 功能与 v1.11.1 完全一致，无需重新配置",
-  "sha256": "C6B12618B58CD45D14D871DDCC0955B6D6EF4FE7627791EFF15B3DC83C5788CC",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.11.2/Boss-Translator-v1.11.2.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.11.2"
+  "notes": "1. 订阅制升级：一枚订阅码绑定一个客户，可在云端续费、吊销、限制设备数，续费后码不变、客户无需重贴\n2. 购买后自助激活：付款自动收到领取链接，点开即得专属码\n3. 客户端免配置：订阅模式下的中转地址已内置，只需粘贴订阅码\n4. 弹窗新增「到期剩余天数」与「设备 1/3 台」，7 天内到期自动出现「续费」入口\n5. 企业离线激活码（BT1）逻辑不变，与订阅码可并行使用",
+  "sha256": "E29D3AE35994C3672945D2793105F21A6F56C61FBEEE5C45CBD53C35CD91D25D",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.12.0/Boss-Translator-v1.12.0.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.12.0"
 }
