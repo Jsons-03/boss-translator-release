@@ -1,9 +1,9 @@
 {
-  "version": "1.11.1",
+  "version": "1.11.2",
   "minVersion": "1.7.0",
   "date": "2026-12-14",
-  "notes": "1. 更新通道迁移：源码仓库转为私密，安装包与版本清单迁到公开发布仓\n2. 功能与 v1.11.0 完全一致（订阅服务 + 订阅状态面板 + 档位语言解锁）",
-  "sha256": "88B82489ACA07A95DAA4C807A9A9D16D666097051370499A2E29B3B470B4DEEF",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.11.1/Boss-Translator-v1.11.1.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.11.1"
+  "notes": "1. 安装包改为压缩混淆后的代码，解压不再能直接读源码（体积从 158 KB 降到 81 KB）\n2. 新增构建脚本，每次发版自动压缩混淆 + 自检 + 出 sha256\n3. 功能与 v1.11.1 完全一致，无需重新配置",
+  "sha256": "C6B12618B58CD45D14D871DDCC0955B6D6EF4FE7627791EFF15B3DC83C5788CC",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.11.2/Boss-Translator-v1.11.2.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.11.2"
 }
