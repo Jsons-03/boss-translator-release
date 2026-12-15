@@ -1,9 +1,9 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "minVersion": "1.7.0",
-  "date": "2026-12-14",
-  "notes": "1. 订阅制升级：一枚订阅码绑定一个客户，可在云端续费、吊销、限制设备数，续费后码不变、客户无需重贴\n2. 购买后自助激活：付款自动收到领取链接，点开即得专属码\n3. 客户端免配置：订阅模式下的中转地址已内置，只需粘贴订阅码\n4. 弹窗新增「到期剩余天数」与「设备 1/3 台」，7 天内到期自动出现「续费」入口\n5. 企业离线激活码（BT1）逻辑不变，与订阅码可并行使用",
-  "sha256": "E29D3AE35994C3672945D2793105F21A6F56C61FBEEE5C45CBD53C35CD91D25D",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.12.0/Boss-Translator-v1.12.0.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.12.0"
+  "date": "2026-12-15",
+  "notes": "1. 双向翻译：客户发来的英语 / 西语 / 法语 / 阿语 / 葡语，一键译成汉语（译文在上、原文在下）\n2. 源语言与目标语言都可自由配置：源语言可选自动识别或指定语种，目标语言六选一（英/西/法/阿/葡/汉）\n3. 语种自动识别：中文、阿拉伯字母直接判定，拉丁文本按高频词与变音符号打分，判不准交给模型，不硬猜\n4. 新增汉语与葡萄牙语两门语言；葡语按巴西用法（pt-BR），汉语只用简体、拒绝翻译腔\n5. 源与目标相同时只提示「内容已经是X，无需翻译」，不发请求、不计费\n6. 免费版开放「任何外语 → 汉语」，法语 / 阿拉伯语 / 葡萄牙语仍为 Pro",
+  "sha256": "91184E34BEF705046AD4E2109C6FF6FAB4C1E7E8E159F3A3EB50D83150639A5B",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.13.0/Boss-Translator-v1.13.0.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.13.0"
 }
