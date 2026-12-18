@@ -1,9 +1,9 @@
 {
-  "version": "1.13.0",
+  "version": "1.18.0",
   "minVersion": "1.7.0",
-  "date": "2026-12-15",
-  "notes": "1. 双向翻译：客户发来的英语 / 西语 / 法语 / 阿语 / 葡语，一键译成汉语（译文在上、原文在下）\n2. 源语言与目标语言都可自由配置：源语言可选自动识别或指定语种，目标语言六选一（英/西/法/阿/葡/汉）\n3. 语种自动识别：中文、阿拉伯字母直接判定，拉丁文本按高频词与变音符号打分，判不准交给模型，不硬猜\n4. 新增汉语与葡萄牙语两门语言；葡语按巴西用法（pt-BR），汉语只用简体、拒绝翻译腔\n5. 源与目标相同时只提示「内容已经是X，无需翻译」，不发请求、不计费\n6. 免费版开放「任何外语 → 汉语」，法语 / 阿拉伯语 / 葡萄牙语仍为 Pro",
-  "sha256": "91184E34BEF705046AD4E2109C6FF6FAB4C1E7E8E159F3A3EB50D83150639A5B",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.13.0/Boss-Translator-v1.13.0.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.13.0"
+  "date": "2026-12-18",
+  "notes": "1. 订阅支持自助续费：续费入口在购买弹层，付款后到期日自动延长，订阅码与设备不变\n2. 付款页面不再直接显示订阅码：付款成功后回到弹层自动领取，防止冒领\n3. 设备绑定改为本地安装标识：重装或升级后设备身份保持稳定，旧设备码自动迁移不占名额\n4. 订阅码统一大小写格式，避免粘贴差异导致校验失败\n5. 本机 API Key / 订阅码仅保存在当前浏览器本地，不再随 Chrome 账号同步\n6. 译文缓存 24 小时自动过期",
+  "sha256": "825D57123C2DC48CD601C7E19FAA24A7FB9B74224E05A816AA6241DCD66FB2C8",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.18.0/Boss-Translator-v1.18.0.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.18.0"
 }
