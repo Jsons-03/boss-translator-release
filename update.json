@@ -1,9 +1,10 @@
 {
-  "version": "1.18.0",
+  "version": "1.19.1",
   "minVersion": "1.7.0",
-  "date": "2026-12-18",
-  "notes": "1. 订阅支持自助续费：续费入口在购买弹层，付款后到期日自动延长，订阅码与设备不变\n2. 付款页面不再直接显示订阅码：付款成功后回到弹层自动领取，防止冒领\n3. 设备绑定改为本地安装标识：重装或升级后设备身份保持稳定，旧设备码自动迁移不占名额\n4. 订阅码统一大小写格式，避免粘贴差异导致校验失败\n5. 本机 API Key / 订阅码仅保存在当前浏览器本地，不再随 Chrome 账号同步\n6. 译文缓存 24 小时自动过期",
-  "sha256": "825D57123C2DC48CD601C7E19FAA24A7FB9B74224E05A816AA6241DCD66FB2C8",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.18.0/Boss-Translator-v1.18.0.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.18.0"
+  "date": "2026-12-21",
+  "notes": "1. 新增中英文界面一键切换：扩展弹窗、网页悬浮提示、官网价格 / 隐私 / 技术支持页均支持，立即生效并自动记住选择\n2. 英文界面使用产品名 Boss Translator，扩展名称、简介与工具栏提示随浏览器语言自动显示\n3. 官网链接自动携带当前界面语言，隐私政策与帮助文档提供完整英文版\n4. 翻译方向、AI 提示词与用户文本处理逻辑不变",
+  "notesEn": "1. One-click Chinese/English switch across the extension popup, on-page overlay, and the pricing, privacy and help pages — applies instantly and remembers your choice\n2. The English UI uses the product name Boss Translator; extension name, description and toolbar tooltip follow the browser language\n3. Website links carry the current UI language automatically; full English privacy policy and help docs included\n4. Translation direction, AI prompts and user-text handling are unchanged",
+  "sha256": "7D7F4DBAF5357FF05A012B1494A361E084E13C6AB636CFBC4FFB2196F9EF3513",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.19.1/Boss-Translator-v1.19.1.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.19.1"
 }
