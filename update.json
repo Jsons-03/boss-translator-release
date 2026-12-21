@@ -1,10 +1,10 @@
 {
-  "version": "1.19.1",
+  "version": "1.19.2",
   "minVersion": "1.7.0",
   "date": "2026-12-21",
-  "notes": "1. 新增中英文界面一键切换：扩展弹窗、网页悬浮提示、官网价格 / 隐私 / 技术支持页均支持，立即生效并自动记住选择\n2. 英文界面使用产品名 Boss Translator，扩展名称、简介与工具栏提示随浏览器语言自动显示\n3. 官网链接自动携带当前界面语言，隐私政策与帮助文档提供完整英文版\n4. 翻译方向、AI 提示词与用户文本处理逻辑不变",
-  "notesEn": "1. One-click Chinese/English switch across the extension popup, on-page overlay, and the pricing, privacy and help pages — applies instantly and remembers your choice\n2. The English UI uses the product name Boss Translator; extension name, description and toolbar tooltip follow the browser language\n3. Website links carry the current UI language automatically; full English privacy policy and help docs included\n4. Translation direction, AI prompts and user-text handling are unchanged",
-  "sha256": "7D7F4DBAF5357FF05A012B1494A361E084E13C6AB636CFBC4FFB2196F9EF3513",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.19.1/Boss-Translator-v1.19.1.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.19.1"
+  "notes": "1. 防限流可靠性升级：所有翻译请求统一排队，按服务商自动控制请求间隔，连续翻译不再互相触发限流\n2. 遇到 429 / 503 / 529 自动退避重试（优先遵循 Retry-After，最多 3 次），DeepL 限额提示不再与限流混淆\n3. DeepL 长文本自动分段翻译并按原格式拼回\n4. 悬浮层新增排队中、自动重试倒计时、长文本分段进度提示\n5. 订阅翻译服务端增加上游重试与多 Key 轮换，失败自动退还字符额度\n6. 翻译方向、提示词、授权体系与用户文本处理语义不变",
+  "notesEn": "1. Rate-limit reliability upgrade: all translation requests share one queue with provider-specific pacing, so consecutive translations no longer trigger each other’s rate limits\n2. Automatic backoff retry on 429 / 503 / 529 (honors Retry-After first, up to 3 retries); DeepL rate limits and quota exhaustion now show distinct messages\n3. Long DeepL texts are translated in chunks and reassembled in their original layout\n4. The on-page overlay now shows queueing, retry countdowns and long-text chunk progress\n5. The subscription relay now retries upstream requests, rotates multiple API keys, and refunds character quota on final failure\n6. Translation direction, prompts, licensing and user-text handling are unchanged",
+  "sha256": "49FDBF525437F86FB64FA7DB54EFE0A5647295B76BF1561284C7B3504E2F0E8B",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.19.2/Boss-Translator-v1.19.2.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.19.2"
 }
