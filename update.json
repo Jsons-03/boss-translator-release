@@ -1,10 +1,10 @@
 {
-  "version": "1.19.2",
+  "version": "1.20.0",
   "minVersion": "1.7.0",
-  "date": "2026-12-21",
-  "notes": "1. 防限流可靠性升级：所有翻译请求统一排队，按服务商自动控制请求间隔，连续翻译不再互相触发限流\n2. 遇到 429 / 503 / 529 自动退避重试（优先遵循 Retry-After，最多 3 次），DeepL 限额提示不再与限流混淆\n3. DeepL 长文本自动分段翻译并按原格式拼回\n4. 悬浮层新增排队中、自动重试倒计时、长文本分段进度提示\n5. 订阅翻译服务端增加上游重试与多 Key 轮换，失败自动退还字符额度\n6. 翻译方向、提示词、授权体系与用户文本处理语义不变",
-  "notesEn": "1. Rate-limit reliability upgrade: all translation requests share one queue with provider-specific pacing, so consecutive translations no longer trigger each other’s rate limits\n2. Automatic backoff retry on 429 / 503 / 529 (honors Retry-After first, up to 3 retries); DeepL rate limits and quota exhaustion now show distinct messages\n3. Long DeepL texts are translated in chunks and reassembled in their original layout\n4. The on-page overlay now shows queueing, retry countdowns and long-text chunk progress\n5. The subscription relay now retries upstream requests, rotates multiple API keys, and refunds character quota on final failure\n6. Translation direction, prompts, licensing and user-text handling are unchanged",
-  "sha256": "49FDBF525437F86FB64FA7DB54EFE0A5647295B76BF1561284C7B3504E2F0E8B",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.19.2/Boss-Translator-v1.19.2.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.19.2"
+  "date": "2026-12-22",
+  "notes": "1. 购买页升级为双路径：美元由 Creem 安全收银台付款并自动发码，订阅码自动写入「订阅服务」校验激活，买断码自动激活\n2. 人民币付款保留微信 / 支付宝收款码（扩展内本地收款码 + 官网自助 / 人工流程不变）\n3. 新增本地购买页（pay.html），支持中英文切换、月付 / 年付、买断 1 台 / 3 台；付款后自动检测订单并激活\n4. 扩展后台新增订单轮询与自动解锁，最长等待 30 分钟，关闭购买页后可恢复等待状态\n5. 弹窗购买入口与档位按钮直接打开本地购买页；美元价格与人民币参考价同时展示\n6. 修复部分旧入口跳转官网后无法直接看到双路径的问题",
+  "notesEn": "1. Purchase flow now supports two paths: USD payments use Creem Checkout with automatic code delivery; subscription codes are saved under “Subscription” and verified automatically, and lifetime codes are activated automatically\n2. CNY payments keep WeChat Pay / Alipay QR codes, with bundled local QR images and the existing website self-service / manual flow\n3. New local purchase page (pay.html) with Chinese / English switching, monthly / yearly billing and lifetime 1 / 3 devices; orders are detected and activated automatically\n4. Background now polls pending orders and activates licenses automatically for up to 30 minutes, resuming after reopening the purchase page\n5. Popup purchase entry and plan buttons open the local purchase page directly; USD prices and CNY reference prices are shown together\n6. Legacy entry links now land on the dual-path purchase experience",
+  "sha256": "B23296288056B98E3AA2849FE5E91A06B73B345252E1CBB50054FC6355DED516",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.20.0/Boss-Translator-v1.20.0.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.20.0"
 }
