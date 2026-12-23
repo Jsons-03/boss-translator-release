@@ -1,10 +1,10 @@
 {
-  "version": "1.21.0",
+  "version": "1.22.0",
   "minVersion": "1.7.0",
   "date": "2026-12-23",
-  "notes": "1. 美元支付升级为 Waffo Pancake 安全收银台：支持银行卡等付款方式，付款成功后 Webhook 自动验签并发放激活码\n2. 本地购买页美元路径切换 Waffo：订阅码自动写入「订阅服务」并切换服务商，买断码自动激活\n3. 等待付款最长 2 小时；付款已确认但发码暂未完成时显示「正在发放授权」并自动重试，不再误判失败\n4. 兼容旧版本未完成订单，升级后继续查询并自动激活\n5. 官网美元购买入口切换 Waffo，新增支付返回页自动展示激活码\n6. 客服邮箱统一为 support@boss-translator.online",
-  "notesEn": "1. USD payments now use Waffo Pancake secure checkout; Waffo webhooks verify signatures and issue license codes automatically\n2. The local purchase page now uses Waffo for USD: subscription codes are saved under Subscription with the provider switched automatically, and lifetime codes activate automatically\n3. Pending orders wait up to 2 hours; if payment is confirmed but code issuance is still processing, the page shows an issuing status and retries automatically instead of reporting failure\n4. Pending orders from older versions remain supported and continue to be checked and activated after upgrade\n5. The website USD purchase flow now uses Waffo, with a new return page that displays the license code automatically\n6. Support email unified to support@boss-translator.online",
-  "sha256": "2723A82B94D3D21552F7E582BFDBF3792F0A85C6D201EA3D9947C392058C608F",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.21.0/Boss-Translator-v1.21.0.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.21.0"
+  "notes": "1. 7 天全功能试用改为服务端领取：在扩展弹窗填写邮箱并输入 6 位验证码后开始计时；每个邮箱、每台设备仅限领取一次，卸载重装不会重置试用\n2. 老用户升级到 v1.22.0 后，统一按首次领取时间重新计算 7 天\n3. 试用期间每天自动联网校验一次（最多 24 小时一次），异常断网有 48 小时宽限；到期自动降为免费版\n4. 试用状态由云端签名 token 校验，防止通过修改本地时间或清理本地存储绕过\n5. 官网文案与隐私政策同步更新，明确邮箱验证码、设备指纹哈希与每日校验用途\n6. 修复试用状态与订阅状态在弹窗中的显示衔接",
+  "notesEn": "1. The 7-day full-feature trial is now claimed server-side: enter your email in the popup and verify a 6-digit code to start; one claim per email and device, and reinstalling no longer resets the trial\n2. Existing users get a fresh 7 days counted from their first claim after upgrading to v1.22.0\n3. During an active trial the extension checks status online once per day (at most every 24 hours), with a 48-hour offline grace period; afterwards it drops to the Free plan\n4. Trial status is validated with a cloud-signed token to prevent bypassing via local clock changes or clearing local storage\n5. Website copy and privacy policy updated to disclose email verification, hashed device fingerprint and daily trial checks\n6. Fixed popup status handoff between trial and subscription states",
+  "sha256": "FD606E29322E6AD517351BF46EF0FB4221DDCE599ABF4B2E66F2AEC10637A024",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.0/Boss-Translator-v1.22.0.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.0"
 }
