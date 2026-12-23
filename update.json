@@ -1,10 +1,10 @@
 {
-  "version": "1.20.0",
+  "version": "1.21.0",
   "minVersion": "1.7.0",
-  "date": "2026-12-22",
-  "notes": "1. 购买页升级为双路径：美元由 Creem 安全收银台付款并自动发码，订阅码自动写入「订阅服务」校验激活，买断码自动激活\n2. 人民币付款保留微信 / 支付宝收款码（扩展内本地收款码 + 官网自助 / 人工流程不变）\n3. 新增本地购买页（pay.html），支持中英文切换、月付 / 年付、买断 1 台 / 3 台；付款后自动检测订单并激活\n4. 扩展后台新增订单轮询与自动解锁，最长等待 30 分钟，关闭购买页后可恢复等待状态\n5. 弹窗购买入口与档位按钮直接打开本地购买页；美元价格与人民币参考价同时展示\n6. 修复部分旧入口跳转官网后无法直接看到双路径的问题",
-  "notesEn": "1. Purchase flow now supports two paths: USD payments use Creem Checkout with automatic code delivery; subscription codes are saved under “Subscription” and verified automatically, and lifetime codes are activated automatically\n2. CNY payments keep WeChat Pay / Alipay QR codes, with bundled local QR images and the existing website self-service / manual flow\n3. New local purchase page (pay.html) with Chinese / English switching, monthly / yearly billing and lifetime 1 / 3 devices; orders are detected and activated automatically\n4. Background now polls pending orders and activates licenses automatically for up to 30 minutes, resuming after reopening the purchase page\n5. Popup purchase entry and plan buttons open the local purchase page directly; USD prices and CNY reference prices are shown together\n6. Legacy entry links now land on the dual-path purchase experience",
-  "sha256": "B23296288056B98E3AA2849FE5E91A06B73B345252E1CBB50054FC6355DED516",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.20.0/Boss-Translator-v1.20.0.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.20.0"
+  "date": "2026-12-23",
+  "notes": "1. 美元支付升级为 Waffo Pancake 安全收银台：支持银行卡等付款方式，付款成功后 Webhook 自动验签并发放激活码\n2. 本地购买页美元路径切换 Waffo：订阅码自动写入「订阅服务」并切换服务商，买断码自动激活\n3. 等待付款最长 2 小时；付款已确认但发码暂未完成时显示「正在发放授权」并自动重试，不再误判失败\n4. 兼容旧版本未完成订单，升级后继续查询并自动激活\n5. 官网美元购买入口切换 Waffo，新增支付返回页自动展示激活码\n6. 客服邮箱统一为 support@boss-translator.online",
+  "notesEn": "1. USD payments now use Waffo Pancake secure checkout; Waffo webhooks verify signatures and issue license codes automatically\n2. The local purchase page now uses Waffo for USD: subscription codes are saved under Subscription with the provider switched automatically, and lifetime codes activate automatically\n3. Pending orders wait up to 2 hours; if payment is confirmed but code issuance is still processing, the page shows an issuing status and retries automatically instead of reporting failure\n4. Pending orders from older versions remain supported and continue to be checked and activated after upgrade\n5. The website USD purchase flow now uses Waffo, with a new return page that displays the license code automatically\n6. Support email unified to support@boss-translator.online",
+  "sha256": "2723A82B94D3D21552F7E582BFDBF3792F0A85C6D201EA3D9947C392058C608F",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.21.0/Boss-Translator-v1.21.0.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.21.0"
 }
