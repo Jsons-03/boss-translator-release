@@ -1,10 +1,10 @@
 {
-  "version": "1.22.0",
+  "version": "1.22.1",
   "minVersion": "1.7.0",
   "date": "2026-12-23",
-  "notes": "1. 7 天全功能试用改为服务端领取：在扩展弹窗填写邮箱并输入 6 位验证码后开始计时；每个邮箱、每台设备仅限领取一次，卸载重装不会重置试用\n2. 老用户升级到 v1.22.0 后，统一按首次领取时间重新计算 7 天\n3. 试用期间每天自动联网校验一次（最多 24 小时一次），异常断网有 48 小时宽限；到期自动降为免费版\n4. 试用状态由云端签名 token 校验，防止通过修改本地时间或清理本地存储绕过\n5. 官网文案与隐私政策同步更新，明确邮箱验证码、设备指纹哈希与每日校验用途\n6. 修复试用状态与订阅状态在弹窗中的显示衔接",
-  "notesEn": "1. The 7-day full-feature trial is now claimed server-side: enter your email in the popup and verify a 6-digit code to start; one claim per email and device, and reinstalling no longer resets the trial\n2. Existing users get a fresh 7 days counted from their first claim after upgrading to v1.22.0\n3. During an active trial the extension checks status online once per day (at most every 24 hours), with a 48-hour offline grace period; afterwards it drops to the Free plan\n4. Trial status is validated with a cloud-signed token to prevent bypassing via local clock changes or clearing local storage\n5. Website copy and privacy policy updated to disclose email verification, hashed device fingerprint and daily trial checks\n6. Fixed popup status handoff between trial and subscription states",
-  "sha256": "FD606E29322E6AD517351BF46EF0FB4221DDCE599ABF4B2E66F2AEC10637A024",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.0/Boss-Translator-v1.22.0.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.0"
+  "notes": "1. 新增韩语（ko）、俄语（ru）翻译：支持中 ↔ 韩、中 ↔ 俄双向互译，网页悬浮菜单、弹窗源语言与目标语言均可选择\n2. 自动语种识别新增韩文（Hangul）与西里尔字母（Cyrillic）检测，支持 // ko、// ru 后缀指定语言\n3. 韩语使用韩文与商务敬语，俄语使用西里尔字母与正式商务语体；DeepL 与云端订阅服务同步适配 KO / RU\n4. 权限调整为八语：免费版仍为英语 ↔ 汉语；7 天试用、三档订阅与买断版解锁法语、阿拉伯语、葡萄牙语、韩语、俄语\n5. 老用户升级后若原本已启用全部语言，将自动补上韩语、俄语\n6. 扩展弹窗、购买页、官网与指南文案同步为八语",
+  "notesEn": "1. Added Korean (ko) and Russian (ru) translation: two-way Chinese ↔ Korean and Chinese ↔ Russian, selectable in the webpage floating menu and popup source/target selectors\n2. Auto-detect now recognizes Hangul and Cyrillic, with // ko and // ru suffix triggers\n3. Korean uses Hangul with business honorifics and Russian uses Cyrillic with a formal business register; DeepL and cloud subscription service support KO / RU\n4. Permissions expanded to eight languages: Free stays English ↔ Chinese; the 7-day trial, all three subscriptions and Lifetime unlock French, Arabic, Portuguese, Korean and Russian\n5. Existing users who had all languages enabled are automatically given Korean and Russian after upgrading\n6. Popup, payment page, website and guides updated to eight languages",
+  "sha256": "45FD873B6F412D8C5B57E7D3C145246C0C2814BC537539B50BE5E5125CFFDF0A",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.1/Boss-Translator-v1.22.1.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.1"
 }
