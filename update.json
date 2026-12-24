@@ -1,10 +1,10 @@
 {
-  "version": "1.22.3",
+  "version": "1.22.4",
   "minVersion": "1.7.0",
   "date": "2026-12-24",
-  "notes": "1. 美元订阅价格与额度更新：轻量 $12/月（30 万字符）、标准 $29/月（100 万字符）、专业 $59/月（250 万字符）；买断 1 台 $79、3 台 $120\n2. 美元仅支持月付，无自动续费；扩展购买页移除美元年付切换，人民币价格与年付保持不变\n3. 扩展弹窗方案卡、购买页、Waffo 店铺与官网价目和额度统一\n4. 修复扩展购买页美元标题被覆盖、旧官网链接与旧方案卡额度残留的问题",
-  "notesEn": "1. Updated USD pricing and quotas: Lite $12/month (300K chars), Standard $29/month (1M chars), Pro $59/month (2.5M chars); Lifetime $79 (1 device) / $120 (3 devices)\n2. USD plans are monthly only with no auto-renewal; removed the USD annual toggle from the extension purchase page, while CNY monthly and annual prices stay unchanged\n3. Synced plan cards, purchase page, Waffo store and website pricing and quotas\n4. Fixed the overwritten USD header, outdated website links and stale plan-card quotas",
-  "sha256": "4878BF380779BECF11271A2E6708ED8143C044B9A4131F47928C50D957627E9F",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.3/Boss-Translator-v1.22.3.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.3"
+  "notes": "1. 修复多个服务商/模型的 API 密钥互相覆盖的问题：DeepSeek、DeepL、百度千帆、OpenAI、自定义网关和订阅服务的密钥现在分别独立保存，切换服务商时自动回显已保存的密钥，不再需要重复输入\n2. 百度千帆的 API Key 与 Secret Key 分别独立保存；激活订阅码、清空或修改某个服务商的密钥，都不会影响其他服务商已保存的密钥\n3. 兼容旧版单一 Key 配置，升级后自动迁移；当前服务商的密钥仍同步到顶层字段，保持后台翻译与 Waffo 自动发码兼容",
+  "notesEn": "1. Fixed API keys overwriting each other across providers/models: DeepSeek, DeepL, Baidu Qianfan, OpenAI, custom gateways and Subscription now each store their own API key independently, and switching providers automatically restores the saved key instead of requiring re-entry\n2. Baidu Qianfan API Key and Secret Key are stored independently; activating a subscription code, clearing or editing one provider's key never affects keys saved for other providers\n3. Legacy single-key settings migrate automatically after upgrade; the active provider's key stays synced to the top-level fields for compatibility with background translation and Waffo auto-activation",
+  "sha256": "1B7801F994FE99363C337AC9CEE239AD1B51928BF1E6B9431E79C07B3C1A5E41",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.4/Boss-Translator-v1.22.4.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.4"
 }
