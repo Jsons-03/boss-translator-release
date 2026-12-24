@@ -1,10 +1,10 @@
 {
-  "version": "1.22.2",
+  "version": "1.22.3",
   "minVersion": "1.7.0",
-  "date": "2026-12-23",
-  "notes": "1. DeepSeek 接口升级到 V4：默认模型改为 deepseek-flash，可选 deepseek-v4-pro，Base URL 改为 https://api.deepseek.com\n2. 旧配置自动迁移：deepseek-chat → deepseek-flash，deepseek-reasoner → deepseek-v4-pro，无需手动重配\n3. DeepSeek 翻译请求显式关闭思考模式，降低延迟和 token 消耗\n4. 同步修复云端订阅服务上游接口，恢复订阅翻译",
-  "notesEn": "1. Upgraded the DeepSeek integration to V4: default model is now deepseek-flash, with deepseek-v4-pro available; Base URL is now https://api.deepseek.com\n2. Legacy settings migrate automatically: deepseek-chat → deepseek-flash, deepseek-reasoner → deepseek-v4-pro\n3. DeepSeek translation requests explicitly disable thinking mode to reduce latency and token usage\n4. Fixed the cloud subscription upstream endpoint to restore subscription translation",
-  "sha256": "A4BABD01C71762903F37371356596B2363F955FC481EFDEEECF3EE9DA3031188",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.2/Boss-Translator-v1.22.2.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.2"
+  "date": "2026-12-24",
+  "notes": "1. 美元订阅价格与额度更新：轻量 $12/月（30 万字符）、标准 $29/月（100 万字符）、专业 $59/月（250 万字符）；买断 1 台 $79、3 台 $120\n2. 美元仅支持月付，无自动续费；扩展购买页移除美元年付切换，人民币价格与年付保持不变\n3. 扩展弹窗方案卡、购买页、Waffo 店铺与官网价目和额度统一\n4. 修复扩展购买页美元标题被覆盖、旧官网链接与旧方案卡额度残留的问题",
+  "notesEn": "1. Updated USD pricing and quotas: Lite $12/month (300K chars), Standard $29/month (1M chars), Pro $59/month (2.5M chars); Lifetime $79 (1 device) / $120 (3 devices)\n2. USD plans are monthly only with no auto-renewal; removed the USD annual toggle from the extension purchase page, while CNY monthly and annual prices stay unchanged\n3. Synced plan cards, purchase page, Waffo store and website pricing and quotas\n4. Fixed the overwritten USD header, outdated website links and stale plan-card quotas",
+  "sha256": "4878BF380779BECF11271A2E6708ED8143C044B9A4131F47928C50D957627E9F",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.3/Boss-Translator-v1.22.3.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.3"
 }
