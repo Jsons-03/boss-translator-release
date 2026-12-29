@@ -1,10 +1,10 @@
 {
-  "version": "1.22.4",
+  "version": "1.22.5",
   "minVersion": "1.7.0",
-  "date": "2026-12-24",
-  "notes": "1. 修复多个服务商/模型的 API 密钥互相覆盖的问题：DeepSeek、DeepL、百度千帆、OpenAI、自定义网关和订阅服务的密钥现在分别独立保存，切换服务商时自动回显已保存的密钥，不再需要重复输入\n2. 百度千帆的 API Key 与 Secret Key 分别独立保存；激活订阅码、清空或修改某个服务商的密钥，都不会影响其他服务商已保存的密钥\n3. 兼容旧版单一 Key 配置，升级后自动迁移；当前服务商的密钥仍同步到顶层字段，保持后台翻译与 Waffo 自动发码兼容",
-  "notesEn": "1. Fixed API keys overwriting each other across providers/models: DeepSeek, DeepL, Baidu Qianfan, OpenAI, custom gateways and Subscription now each store their own API key independently, and switching providers automatically restores the saved key instead of requiring re-entry\n2. Baidu Qianfan API Key and Secret Key are stored independently; activating a subscription code, clearing or editing one provider's key never affects keys saved for other providers\n3. Legacy single-key settings migrate automatically after upgrade; the active provider's key stays synced to the top-level fields for compatibility with background translation and Waffo auto-activation",
-  "sha256": "1B7801F994FE99363C337AC9CEE239AD1B51928BF1E6B9431E79C07B3C1A5E41",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.4/Boss-Translator-v1.22.4.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.4"
+  "date": "2026-12-29",
+  "notes": "1. 离线激活码升级为联网设备登记：一个离线码最多绑定 2 台设备，超过上限的第 3 台设备会被拒绝并提示联系客服重置；1 台买断码仍限 1 台\n2. 已激活的老用户升级后自动完成设备登记迁移；断网或接口暂时异常时保留本地授权，明确被拒绝（超限、被重置、吊销或过期）会及时清理本地授权\n3. 新增离线码定期在线复核（约每 6 小时，失败每 5 分钟重试）；客服重置设备绑定后，旧设备会在下次复核时自动清理\n4. 授权页右下角新增「检查更新」按钮，点击即可立即检查并显示结果\n5. 配套激活码签发器升级至 v2.6.1：离线码设备上限固定为 2 台，支持对离线码执行「清空设备绑定」",
+  "notesEn": "1. Offline activation codes now register devices online: each code binds up to 2 devices, and a 3rd device is rejected with a prompt to contact support for a reset; single-device codes remain limited to 1 device\n2. Existing activated users automatically migrate their device registration after upgrading; the local license is preserved when offline or when the service is temporarily unavailable, while explicit rejections (device limit, reset, revoked, expired) clear the local license\n3. Offline codes are now periodically revalidated online (about every 6 hours, with retries every 5 minutes after failure); after support resets a code, old devices are cleared automatically on the next check\n4. Added a \"Check for Updates\" button at the bottom-right of the license panel for an immediate update check and result\n5. Bundled signing tool upgraded to v2.6.1: the offline code device limit is fixed at 2, with support for clearing device bindings on offline codes",
+  "sha256": "98183CBFD3C2F9C6B92861D674EF554CCB1F0234BB422B7A9C3538E5F7F2A22D",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.5/Boss-Translator-v1.22.5.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.5"
 }
