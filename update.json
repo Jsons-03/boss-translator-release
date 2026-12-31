@@ -1,10 +1,10 @@
 {
-  "version": "1.22.5",
+  "version": "1.22.6",
   "minVersion": "1.7.0",
-  "date": "2026-12-29",
-  "notes": "1. 离线激活码升级为联网设备登记：一个离线码最多绑定 2 台设备，超过上限的第 3 台设备会被拒绝并提示联系客服重置；1 台买断码仍限 1 台\n2. 已激活的老用户升级后自动完成设备登记迁移；断网或接口暂时异常时保留本地授权，明确被拒绝（超限、被重置、吊销或过期）会及时清理本地授权\n3. 新增离线码定期在线复核（约每 6 小时，失败每 5 分钟重试）；客服重置设备绑定后，旧设备会在下次复核时自动清理\n4. 授权页右下角新增「检查更新」按钮，点击即可立即检查并显示结果\n5. 配套激活码签发器升级至 v2.6.1：离线码设备上限固定为 2 台，支持对离线码执行「清空设备绑定」",
-  "notesEn": "1. Offline activation codes now register devices online: each code binds up to 2 devices, and a 3rd device is rejected with a prompt to contact support for a reset; single-device codes remain limited to 1 device\n2. Existing activated users automatically migrate their device registration after upgrading; the local license is preserved when offline or when the service is temporarily unavailable, while explicit rejections (device limit, reset, revoked, expired) clear the local license\n3. Offline codes are now periodically revalidated online (about every 6 hours, with retries every 5 minutes after failure); after support resets a code, old devices are cleared automatically on the next check\n4. Added a \"Check for Updates\" button at the bottom-right of the license panel for an immediate update check and result\n5. Bundled signing tool upgraded to v2.6.1: the offline code device limit is fixed at 2, with support for clearing device bindings on offline codes",
-  "sha256": "98183CBFD3C2F9C6B92861D674EF554CCB1F0234BB422B7A9C3538E5F7F2A22D",
-  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.5/Boss-Translator-v1.22.5.zip",
-  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.5"
+  "date": "2026-12-31",
+  "notes": "1. 离线码设备上限调整为最多绑定 3 台：1 台买断码仍限 1 台，3 台买断码可绑定 3 台，超过上限的设备会被拒绝并提示联系客服重置\n2. 离线码首次激活及新设备绑定需联网登记设备，激活后约每 6 小时联网复核；断网或接口异常时保留本地授权，明确被拒绝（超限、被重置、吊销或过期）时及时清理\n3. 授权页右下角保留「检查更新」按钮，点击即可立即检查并显示结果；修复更新浮层兜底链接\n4. 配套激活码签发器升级至 v2.6.2：设备数上限调整为 3 台，支持 1 / 2 / 3 台离线码与清空设备绑定\n5. 官网、隐私政策、价格、购买流程、帮助与文档统一为 3 台口径，明确联网登记与复核机制",
+  "notesEn": "1. Offline code device limit is now up to 3 devices: 1-device Lifetime codes remain limited to 1 device, while 3-device codes can bind 3 devices; devices beyond the limit are rejected with a prompt to contact support for a reset\n2. First activation and adding a new device require online device registration, and an online review runs about every 6 hours after activation; network or server errors keep the local license, while explicit rejections (device limit, reset, revoked or expired) clear it\n3. Kept the \"Check for Updates\" button at the bottom-right of the License page for an immediate update check and result; fixed the update overlay fallback link\n4. Bundled key issuer upgraded to v2.6.2: device limit raised to 3, supporting 1 / 2 / 3-device offline codes and device-binding reset\n5. Website, privacy policy, pricing, buying guide, help center and docs now consistently describe the 3-device limit and online registration/review",
+  "sha256": "E5890F9F6426D2DD8F3B0078056174D3DDFFFB4342920D562980356CB3B5E2B1",
+  "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.6/Boss-Translator-v1.22.6.zip",
+  "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.6"
 }
