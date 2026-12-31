@@ -4,7 +4,7 @@
   "date": "2026-12-31",
   "notes": "1. 离线码设备上限调整为最多绑定 3 台：1 台买断码仍限 1 台，3 台买断码可绑定 3 台，超过上限的设备会被拒绝并提示联系客服重置\n2. 离线码首次激活及新设备绑定需联网登记设备，激活后约每 6 小时联网复核；断网或接口异常时保留本地授权，明确被拒绝（超限、被重置、吊销或过期）时及时清理\n3. 授权页右下角保留「检查更新」按钮，点击即可立即检查并显示结果；修复更新浮层兜底链接\n4. 配套激活码签发器升级至 v2.6.2：设备数上限调整为 3 台，支持 1 / 2 / 3 台离线码与清空设备绑定\n5. 官网、隐私政策、价格、购买流程、帮助与文档统一为 3 台口径，明确联网登记与复核机制",
   "notesEn": "1. Offline code device limit is now up to 3 devices: 1-device Lifetime codes remain limited to 1 device, while 3-device codes can bind 3 devices; devices beyond the limit are rejected with a prompt to contact support for a reset\n2. First activation and adding a new device require online device registration, and an online review runs about every 6 hours after activation; network or server errors keep the local license, while explicit rejections (device limit, reset, revoked or expired) clear it\n3. Kept the \"Check for Updates\" button at the bottom-right of the License page for an immediate update check and result; fixed the update overlay fallback link\n4. Bundled key issuer upgraded to v2.6.2: device limit raised to 3, supporting 1 / 2 / 3-device offline codes and device-binding reset\n5. Website, privacy policy, pricing, buying guide, help center and docs now consistently describe the 3-device limit and online registration/review",
-  "sha256": "E5890F9F6426D2DD8F3B0078056174D3DDFFFB4342920D562980356CB3B5E2B1",
+  "sha256": "C55E51ABC97DF8D42DE5B51900C299F5F493D244F8999C66A34885BE9CDB8242",
   "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.22.6/Boss-Translator-v1.22.6.zip",
   "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.22.6"
 }
