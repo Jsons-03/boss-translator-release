@@ -4,7 +4,7 @@
   "date": "2026-12-31",
   "notes": "1. 新客户安装扩展后自动切换到「订阅服务」，自动获得一个 7 天内有效的试用订阅码（每台设备仅限一次，无需邮箱验证）；试用期间使用内置 DeepSeek 接口，八语双向，共 50,000 字符额度、单次最高 20,000 字符\n2. 试用到期自动降为免费版（英语 ↔ 汉语，每天 30 次、单次 1,000 字符），不扣费、不自动续费；已有自有 API Key 或付费授权的老用户不会被自动覆盖\n3. 修复订阅到期后的续费入口，直接打开官网自助续费页\n4. 统一付款页退款摘要与退款政策口径；更新隐私政策中自动试用数据说明与商店版 / 解压版权限差异",
   "notesEn": "1. New installations automatically switch to Subscription mode and receive a 7-day trial subscription code (once per device, no email verification needed). During the trial, translations use the built-in DeepSeek access for eight languages, with a 50,000-character total quota and up to 20,000 characters per request\n2. When the trial ends, the extension automatically drops to the Free plan (English ↔ Chinese, 30 requests/day, 1,000 characters per request) with no charge and no auto-renewal; existing users with their own API Key or paid license are not overwritten\n3. Fixed the renewal entry after a subscription expires so it opens the website self-service renewal page directly\n4. Unified payment-page refund summary with the official refund policy; updated privacy policy for auto-trial data and Store vs. unpacked build permissions",
-  "sha256": "37ABF295DC612DD84577A833A74FC38C19523EF6CE7D41E5A4EE0E15A0343183",
+  "sha256": "93D8618ED9399F18A3B7A42A0C55BDE25A29D97EABC9835C5CBD7E7096A39BFB",
   "downloadUrl": "https://github.com/Jsons-03/boss-translator-release/releases/download/v1.23.0/Boss-Translator-v1.23.0.zip",
   "pageUrl": "https://github.com/Jsons-03/boss-translator-release/releases/tag/v1.23.0"
 }
